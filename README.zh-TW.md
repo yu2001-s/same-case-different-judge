@@ -525,3 +525,7 @@
 ---
 
 研究方法、資料來源與所有程式碼請見英文版的 [About this repository](README.md#about-this-repository)。
+
+## 授權
+
+程式碼、分析、圖表與報告採用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)；政府公開資料與法院裁判書依相關法令維持公開資料性質。

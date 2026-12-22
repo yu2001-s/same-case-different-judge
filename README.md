@@ -650,3 +650,7 @@ We also tested the claims that judges are swayed by the day: weekday, month-end 
 Methods and reproduction steps: [`docs/methods-full-programme.md`](docs/methods-full-programme.md). Raw microdata and judgment texts are not included: the texts contain defendants' names. Bulk judgment downloads need a free Judicial Yuan open-data member account.
 
 All data come from public sources (Judicial Yuan open data and judgment database; Central Election Commission). Court judgments, including judges' names, are public under 法院組織法 §83. Differences between judges described here are within the legal sentencing ranges and do not indicate misconduct.
+
+## License
+
+Code, analysis, figures, and reports are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Official government open data and court judgments remain public sources under applicable law.
